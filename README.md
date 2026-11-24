@@ -136,24 +136,3 @@ the website compares saved experiments from results/metrics.csv. market details 
 the original dashboard, notebook, presentation, checkpoints, research scripts and scientific tests remain available. the homepage replaces the old redirect; research_dashboard.html keeps the full 27-view gallery. the animation is illustrative project media, not experimental evidence.
 
 assets/research-film.gif is an unchanged copy of the supplied gemini_video_slow.gif: 800 × 450 pixels, 240 frames and a 20-second loop. the website uses this gif; this readme uses the original project cover image. the website can pause it on a still frame and shows that still frame by default when reduced motion is enabled.
-
-preview the website from the repository root:
-
-```sh
-python3 -m http.server 8000
-```
-
-open http://localhost:8000. the site needs no build or javascript package installation. its csv-backed interactions require an http server rather than opening index.html as a file.
-
-validate the website's metric calculations:
-
-```sh
-node --test tests/site.test.mjs
-```
-
-after editing this readme, regenerate its web edition with the optional authoring dependency:
-
-```sh
-python -m pip install markdown beautifulsoup4
-python scripts/build_readme.py
-```

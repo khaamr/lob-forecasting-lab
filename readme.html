@@ -679,25 +679,6 @@ python -m pytest -q tests
     <p>
      assets/research-film.gif is an unchanged copy of the supplied gemini_video_slow.gif: 800 × 450 pixels, 240 frames and a 20-second loop. the website uses this gif; this readme uses the original project cover image. the website can pause it on a still frame and shows that still frame by default when reduced motion is enabled.
     </p>
-    <p>
-     preview the website from the repository root:
-    </p>
-    <pre><code class="language-sh">python3 -m http.server 8000
-</code></pre>
-    <p>
-     open http://localhost:8000. the site needs no build or javascript package installation. its csv-backed interactions require an http server rather than opening index.html as a file.
-    </p>
-    <p>
-     validate the website's metric calculations:
-    </p>
-    <pre><code class="language-sh">node --test tests/site.test.mjs
-</code></pre>
-    <p>
-     after editing this readme, regenerate its web edition with the optional authoring dependency:
-    </p>
-    <pre><code class="language-sh">python -m pip install markdown beautifulsoup4
-python scripts/build_readme.py
-</code></pre>
    </article>
   </main>
   <footer class="shell footer">
